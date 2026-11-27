@@ -1,0 +1,25 @@
+{
+  "repo": "Devolutions-RDM-2026-Setup",
+  "product": "Devolutions RDM 2026 Setup",
+  "product_title": "Devolutions RDM 2026 Setup",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "devolutions-rdm",
+    "devolutions-app",
+    "devolutions-2026",
+    "developer-tools",
+    "database-client",
+    "it-admin",
+    "how-to-install-devolutions",
+    "how-to-setup-devolutions",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
